@@ -1,0 +1,5 @@
+{
+  "name": "SRIHARSHA PORTFOLIO",
+  "description": "A sleek, modern, and professional portfolio website built with React, TypeScript, and Tailwind CSS. It features an interactive AI-powered bio generator using the Gemini API to create compelling professional summaries from keywords.",
+  "requestFramePermissions": []
+}
